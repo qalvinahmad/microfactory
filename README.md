@@ -1,0 +1,33 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Microfactory icon"></p>
+<h1 align="center">Microfactory</h1>
+<p align="center">Custom production orders for 3D printing and CNC parts.</p>
+
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Pricing a part"></p>
+
+> Orders, rates, machines and stock are sample data. Payment and delivery are simulated and no command is sent to a machine. Prices are estimates.
+
+## Features
+
+- Open a 3D model in the browser and see its price
+- Production problems shown before ordering
+- Factory queue, machine schedule and materials
+- Parametric shapes for customers without a model
+
+## Screens
+
+<p align="center">
+<img src="assets/screen-2.png" width="410" alt="Factory queue">
+<img src="assets/screen-3.png" width="410" alt="Making a shape">
+</p>
+
+<p align="center">
+<img src="assets/screen-4.png" width="250" alt="On a phone">
+</p>
+
+## Stack
+
+React, TypeScript, Three.js.
+
+## Source
+
+The code is in a private repository.
