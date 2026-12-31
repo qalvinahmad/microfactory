@@ -1,6 +1,6 @@
 # Microfactory documentation
 
-Microfactory takes custom production orders for 3D printing and CNC parts. Customers open a 3D model in the browser and see its price, production problems are shown before ordering, the factory gets a queue, machine schedule and materials, and there are parametric shapes for customers without a model. Orders, rates, machines and stock are sample data; payment and delivery are simulated, no command is sent to a machine, and prices are estimates.
+Microfactory takes custom production orders for 3D printed parts, FDM and resin. Customers open a 3D model in the browser and see its price, production problems are shown before ordering, the factory gets a queue, machine schedule and materials, and there are parametric shapes for customers without a model. Orders, rates, machines and stock are sample data; payment and delivery are simulated, no command is sent to a machine, and prices are estimates.
 
 ## Contents
 
@@ -18,7 +18,7 @@ Microfactory takes custom production orders for 3D printing and CNC parts. Custo
 ## Features
 
 - Open a 3D model in the browser and see its price
-- Watch the part being made for FDM, resin or CNC, and measure it with a caliper
+- Watch the part being made in FDM or resin, and measure it with a caliper
 - Production problems shown before ordering
 - Factory queue, machine schedule and materials
 - Parametric shapes for customers without a model
@@ -27,7 +27,7 @@ Microfactory takes custom production orders for 3D printing and CNC parts. Custo
 
 | | |
 |---|---|
-| Version | 0.2.0 |
+| Version | 0.3.0 |
 | Category | Business |
 | Platforms | Web |
 | Built with | React, TypeScript, Three.js |
