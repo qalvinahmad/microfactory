@@ -6,6 +6,8 @@
 
 > Orders, rates, machines and stock are sample data. Payment and delivery are simulated and no command is sent to a machine. Prices are estimates.
 
+**[Live demo](https://microfactory-two.vercel.app)**
+
 ## Features
 
 - Open a 3D model in the browser and see its price
