@@ -2,7 +2,7 @@
 <h1 align="center">Microfactory</h1>
 <p align="center">Custom production orders for 3D printing and CNC parts.</p>
 
-<p align="center"><img src="assets/screen-1.png" width="820" alt="Pricing a part"></p>
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Landing page"></p>
 
 > Orders, rates, machines and stock are sample data. Payment and delivery are simulated and no command is sent to a machine. Prices are estimates.
 
@@ -11,6 +11,8 @@
 ## Features
 
 - Open a 3D model in the browser and see its price
+- Watch the part being made: printed layer by layer, lifted from resin or cut from a block
+- Measure it with a caliper on each axis
 - Production problems shown before ordering
 - Factory queue, machine schedule and materials
 - Parametric shapes for customers without a model
@@ -18,8 +20,8 @@
 ## Screens
 
 <p align="center">
-<img src="assets/screen-2.png" width="410" alt="Factory queue">
-<img src="assets/screen-3.png" width="410" alt="Making a shape">
+<img src="assets/screen-2.png" width="410" alt="A flange part-way through 3D printing">
+<img src="assets/screen-3.png" width="410" alt="Factory queue and machines">
 </p>
 
 <p align="center">

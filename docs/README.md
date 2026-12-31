@@ -18,6 +18,7 @@ Microfactory takes custom production orders for 3D printing and CNC parts. Custo
 ## Features
 
 - Open a 3D model in the browser and see its price
+- Watch the part being made for FDM, resin or CNC, and measure it with a caliper
 - Production problems shown before ordering
 - Factory queue, machine schedule and materials
 - Parametric shapes for customers without a model
@@ -26,7 +27,7 @@ Microfactory takes custom production orders for 3D printing and CNC parts. Custo
 
 | | |
 |---|---|
-| Version | 0.1.0 |
+| Version | 0.2.0 |
 | Category | Business |
 | Platforms | Web |
 | Built with | React, TypeScript, Three.js |
